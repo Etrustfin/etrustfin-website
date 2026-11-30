@@ -45,9 +45,9 @@ export default function Nav() {
             <span>Services</span>
             <div className="dropdown-menu">
               <Link href="/services#holistic" onClick={close}>Holistic Financial Planning</Link>
-              <Link href="/services#tax" onClick={close}>Tax-Efficient Strategies</Link>
+              <Link href="/tax-planning" onClick={close}>Tax Planning &amp; Mitigation</Link>
               <Link href="/services#insurance" onClick={close}>Life Insurance Strategies</Link>
-              <Link href="/services#estate" onClick={close}>Estate &amp; Legacy Support</Link>
+              <Link href="/estate-planning" onClick={close}>Estate &amp; Legacy Planning</Link>
               <Link href="/services#generational" onClick={close}>Generational Wealth</Link>
               <Link href="/services#women" onClick={close}>Wealth Planning for Women</Link>
             </div>

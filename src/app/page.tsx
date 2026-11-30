@@ -8,12 +8,12 @@ export default function Home() {
       <header className="hero">
         <div className="wrap hero-grid">
           <div>
-            <p className="eyebrow">Holistic Wealth Planning &middot; Newport Beach, CA</p>
+            <p className="eyebrow">Wealth Planning &amp; Tax Planning &middot; Newport Beach, CA</p>
             <h1>Plan with purpose. Protect what matters. Pass it on with clarity.</h1>
             <p className="lede">
-              Essential Trust Financial helps professionals, business owners, and families connect
-              every piece of their financial life into one strategy: income, taxes, protection,
-              investments, and legacy.
+              Essential Trust Financial is a wealth planning firm for professionals, business owners,
+              and families, specializing in tax planning strategies, tax mitigation, and estate
+              planning. One plan connects your income, taxes, protection, investments, and legacy.
             </p>
             <div className="hero-ctas">
               <a className="btn btn-dark" href={SCHEDULE_URL} target="_blank" rel="noopener">
@@ -200,6 +200,36 @@ export default function Home() {
               </p>
               <Link href="/about">About the Firm</Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <div className="section-head center">
+            <p className="eyebrow">Wealth Planning, Tax-Smart by Design</p>
+            <h2>Tax planning strategies built into your wealth plan.</h2>
+            <p>
+              What you earn, what you keep, and what you pass on are connected decisions. Our tax
+              planning and estate planning work sits inside your wealth plan, coordinated with your
+              CPA and estate attorney.
+            </p>
+          </div>
+          <div className="teaser-grid">
+            <Link className="teaser" href="/tax-planning" style={{ textDecoration: "none" }}>
+              <h3>Tax Planning in Newport Beach</h3>
+              <p>
+                Year-round tax strategies for high earners and business owners: Roth planning,
+                asset location, capital gains timing, retirement plan design, and charitable giving.
+              </p>
+            </Link>
+            <Link className="teaser" href="/estate-planning" style={{ textDecoration: "none" }}>
+              <h3>Estate and Legacy Planning</h3>
+              <p>
+                Beneficiary reviews, will and trust preparation, estate liquidity, business
+                succession, and preparing the next generation.
+              </p>
+            </Link>
           </div>
         </div>
       </section>

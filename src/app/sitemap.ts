@@ -8,6 +8,8 @@ const PAGES = [
   "/about",
   "/who-we-serve",
   "/services",
+  "/tax-planning",
+  "/estate-planning",
   "/how-we-work",
   "/blog",
   "/events",

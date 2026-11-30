@@ -23,20 +23,54 @@ const mulish = Mulish({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Essential Trust Financial | Holistic Wealth Planning in Newport Beach, CA",
+    default: "Wealth Planning and Tax Planning in Newport Beach, CA | Essential Trust Financial",
     template: "%s | Essential Trust Financial",
   },
   description:
-    "Holistic wealth planning, tax-efficient strategies, life insurance, and estate planning support for professionals, business owners, and families in Newport Beach, CA.",
+    "Wealth planning in Newport Beach, CA with tax planning strategies and tax mitigation built in, plus estate planning support for high earners and families.",
   icons: {
     icon: "/assets/logo.png",
   },
+};
+
+// Tells search engines who the firm is, where it is and what it focuses on.
+const businessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  name: "Essential Trust Financial",
+  url: SITE_URL,
+  logo: `${SITE_URL}/assets/logo.png`,
+  image: `${SITE_URL}/assets/newport.jpg`,
+  telephone: "+1-949-502-0898",
+  email: "Info@etrustfin.com",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "895 Dove St, 3rd Floor",
+    addressLocality: "Newport Beach",
+    addressRegion: "CA",
+    postalCode: "92660",
+    addressCountry: "US",
+  },
+  areaServed: ["Newport Beach, CA", "Orange County, CA"],
+  knowsAbout: [
+    "Wealth planning",
+    "Holistic wealth planning",
+    "Tax planning",
+    "Tax mitigation strategies",
+    "Estate planning",
+    "Legacy planning",
+    "Life insurance strategies",
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${marcellus.variable} ${mulish.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessJsonLd) }}
+        />
         <SiteChrome>
           <Nav />
         </SiteChrome>

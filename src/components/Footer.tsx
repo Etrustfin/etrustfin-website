@@ -28,6 +28,8 @@ export default function Footer() {
             <Link href="/about">About Samantha</Link>
             <Link href="/who-we-serve">Who We Serve</Link>
             <Link href="/services">Services</Link>
+            <Link href="/tax-planning">Tax Planning</Link>
+            <Link href="/estate-planning">Estate Planning</Link>
             <Link href="/how-we-work">How We Work</Link>
           </div>
           <div>

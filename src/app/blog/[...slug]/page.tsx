@@ -91,6 +91,14 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
             />
           )}
           <div className="post-content" dangerouslySetInnerHTML={{ __html: post.body }} />
+          <div className="note-box" style={{ marginTop: 40 }}>
+            <h4>Wealth and Tax Planning in Newport Beach</h4>
+            <p>
+              See our <Link href="/tax-planning">tax planning strategies</Link> and{" "}
+              <Link href="/estate-planning">estate planning support</Link>, built into one wealth
+              plan.
+            </p>
+          </div>
         </div>
       </section>
       <FinalCta />

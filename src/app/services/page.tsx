@@ -6,9 +6,9 @@ import AccordionItem from "@/components/AccordionItem";
 import InsuranceCalculator from "@/components/InsuranceCalculator";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Wealth, Tax and Estate Planning Services",
   description:
-    "Holistic financial planning, tax-efficient strategies, life insurance, estate and legacy support, generational wealth, and wealth planning for women in Newport Beach, CA.",
+    "Wealth planning in Newport Beach, CA: holistic financial planning, tax planning and mitigation, estate planning support, life insurance and legacy.",
 };
 
 export default function ServicesPage() {
@@ -51,7 +51,7 @@ export default function ServicesPage() {
               </div>
             </AccordionItem>
 
-            <AccordionItem id="tax" title="Tax-Efficient Wealth Strategies">
+            <AccordionItem id="tax" title="Tax Planning Strategies & Mitigation">
               <div className="svc-inner">
                 <div>
                   <p>
@@ -70,11 +70,14 @@ export default function ServicesPage() {
                 <div>
                   <h4>Includes</h4>
                   <ul>
-                    <li>Tax bucket analysis: taxable, tax-deferred, tax-free</li>
+                    <li>Tax bucket analysis: taxable, tax-deferred, tax-exempt</li>
                     <li>Roth conversion evaluation</li>
                     <li>Account funding order of operations</li>
                     <li>Coordination with your CPA</li>
                   </ul>
+                  <p style={{ marginTop: 18 }}>
+                    <Link href="/tax-planning">See our tax planning strategies</Link>
+                  </p>
                 </div>
               </div>
             </AccordionItem>
@@ -138,6 +141,9 @@ export default function ServicesPage() {
                     <li>Will and trust preparation checklist</li>
                     <li>Family organization: where everything is, who to call</li>
                   </ul>
+                  <p style={{ marginTop: 18 }}>
+                    <Link href="/estate-planning">See our estate planning approach</Link>
+                  </p>
                 </div>
               </div>
             </AccordionItem>
