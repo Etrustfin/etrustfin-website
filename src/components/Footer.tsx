@@ -13,6 +13,8 @@ export default function Footer() {
                 Essential Trust Financial
               </span>
             </div>
+            <p className="foot-tagline">Keeping Families Connected</p>
+            <p className="foot-services">Wealth Planning &middot; Tax Planning &middot; Estate Planning</p>
             <p>
               895 Dove St, 3rd Floor
               <br />

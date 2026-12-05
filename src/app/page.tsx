@@ -10,6 +10,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Wealth Planning &amp; Tax Planning &middot; Newport Beach, CA</p>
             <h1>Plan with purpose. Protect what matters. Pass it on with clarity.</h1>
+            <p className="tagline">Keeping Families Connected</p>
             <p className="lede">
               Essential Trust Financial is a wealth planning firm for professionals, business owners,
               and families, specializing in tax planning strategies, tax mitigation, and estate
